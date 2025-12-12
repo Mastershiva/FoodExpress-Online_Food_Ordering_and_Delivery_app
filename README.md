@@ -239,4 +239,4 @@ Feel free to fork this project and contribute!
 
 Developer: Shiva Narayanan S
 📧 Email: shivaanalyst05@gmail.com
-🔗 GitHub: your GitHub profile link
+🔗 LinkedIn: https://www.linkedin.com/in/shiva-narayanan05/
